@@ -1,15 +1,21 @@
 ## 👋 Hi, I'm Deniz — Principal Frontend Developer
 
-9+ years building large-scale React and Angular applications for telecom, SaaS and enterprise products. I lead frontend architecture, engineering standards and shared foundations for multi-team B2B/B2C platforms, and I use AI-assisted workflows for prototyping, debugging and code review.
+9+ years building large-scale React and Angular applications for telecom, SaaS and enterprise products. I lead frontend architecture, engineering standards and shared foundations for multi-team B2B/B2C platforms, use AI-assisted workflows for prototyping, debugging and code review, and build fast, native desktop tools under **[Handcut](https://github.com/handcut-sh)**.
 
 📍 Istanbul, Türkiye
 
+[![Handcut](https://img.shields.io/badge/Handcut-b81128?style=for-the-badge&logo=github&logoColor=white)](https://github.com/handcut-sh)
 [![Resume](https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://d-lab-plum.vercel.app/resume)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deniz-guzel)
 [![Medium](https://img.shields.io/badge/medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@denizguzel)
 [![Email](https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:denizguzel.iu@gmail.com)
 
-### Side Projects
+### [Handcut](https://github.com/handcut-sh) — Fast, Native Tools
+
+- **[Shinku 真紅](https://github.com/handcut-sh/shinku)** ([website](https://handcut-sh.github.io/shinku/)) — Fast, native disk usage analyzer & cleaner for Windows, macOS, Linux and WSL. Highlights replaceable builds, caches, `node_modules` and AI models in red. Built in Blood with Direct3D 12, Metal and Vulkan.
+- **[Tenon](https://github.com/handcut-sh/tenon)** ([website](https://handcut-sh.github.io/tenon/)) — Fast, GPU-accelerated Git client for Windows, WSL, macOS and Linux. Instant live refresh, native-speed WSL repos, worktrees, rich previews and optional AI commit messages. Built in Rust (GPUI).
+
+### Other Side Projects
 
 - **[relink](https://github.com/denizguzel/relink)** — Rust desktop app for Windows that keeps browser connections on the FortiClient VPN split tunnel. Installer and automated releases via GitHub Actions.
 - **[script-dock](https://github.com/denizguzel/script-dock)** — VS Code extension to run workspace package scripts from a compact side panel. TypeScript, React, Vite.
